@@ -1090,5 +1090,8 @@
   },
   "3.66.0": {
     "en": "Allow BLU H&T ZB to be discovered with cloud driver"
+  },
+  "3.67.0": {
+    "en": "Add definition for Shelly Harvia RSS"
   }
 }

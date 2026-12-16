@@ -13,7 +13,7 @@
       "Shelly Bluetooth"
     ]
   },
-  "version": "3.67.2",
+  "version": "3.67.3",
   "compatibility": ">=12.9.0",
   "platforms": [
     "local",

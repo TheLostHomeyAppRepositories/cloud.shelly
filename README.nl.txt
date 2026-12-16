@@ -28,6 +28,7 @@ Shelly Duo
 Shelly EM
 Shelly Flood
 Shelly Gas (alleen Homey Pro)
+Shelly Harvia RSS (gedeeltelijk - geen updates vanaf het apparaat)
 Shelly Humidity/Temperature
 Shelly i3
 Shelly Motion
